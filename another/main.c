@@ -2,11 +2,11 @@
 
 int main() {
 
-    printf("Hello World!\n");
+    printf("Hello!\n");
 
     int i = 0;
 
-    for (int a = 0; a < 5; a++)
+    for (int a = 0; a < 6; a++)
     {
         i += 2;
     }
